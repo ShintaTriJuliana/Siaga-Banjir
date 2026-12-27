@@ -21,7 +21,7 @@ canvas{width:min(100%,54vh);touch-action:none;border-radius:16px;display:block;m
 <script>
 const app=document.getElementById('app');
 // ====== TEMPEL LINK WEB APP APPS SCRIPT DI ANTARA TANDA KUTIP (diakhiri /exec) ======
-const LINK_SCRIPT='https://script.google.com/macros/s/AKfycbyVPZBCg-1bSvZV0X3ltbzbq0xUBR_5mAODXKnyYVKcY3-S_UtdTEQBG1lcLIHHCBNH/exec';
+const LINK_SCRIPT='https://script.google.com/macros/s/AKfycbwjYt7ai_bRZdsnZ61DiIrbv1bszc6RBevmYHfKCXVrOirgnzoK5ggL6NTGSqEVa6Py/exec';
 // ====================================================================================
 let skor=[];
 function kirimHasil(total){if(!LINK_SCRIPT)return;const p=pemain||{};try{fetch(LINK_SCRIPT,{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({nama:p.nama||'',domisili:p.dom||'',umur:p.umur||'',telepon:p.telp||'',mode:hard?'Menantang':'Santai',skor:skor,bintang:stars,total:total})}).catch(()=>{})}catch(e){}}
